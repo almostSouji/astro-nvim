@@ -22,12 +22,6 @@ return {
       hl(0, "VaultCancelled", { fg = c.overlay0, bold = true })
       hl(0, "VaultUrgent", { fg = c.red, bold = true })
 
-      -- Optional: make obsidian.nvim's UI inside vaults match
-      hl(0, "ObsidianTodo", { fg = c.peach, bold = true })
-      hl(0, "ObsidianDone", { fg = c.green, bold = true })
-      hl(0, "ObsidianRightArrow", { fg = c.sapphire, bold = true })
-      hl(0, "ObsidianTilde", { fg = c.overlay0, bold = true })
-      hl(0, "ObsidianImportant", { fg = c.red, bold = true })
     end
 
     set_vault_hl()
